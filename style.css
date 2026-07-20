@@ -1,0 +1,444 @@
+html{
+    scroll-behavior:smooth;
+}
+html{
+    scroll-behavior:smooth;
+}body {
+    background-color: lightblue;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+h1 {
+    color: darkblue;
+}
+
+p {
+    color: green;
+    font-size: 20px;
+}
+
+button {
+    background-color: blue;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+}
+img {
+    width: 300px;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+}
+nav{
+    background-color: #1f2937;
+    padding: 15px;
+    text-align: center;
+}
+
+nav h2{
+    color: white;
+    margin: 0;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-size: 18px;
+}
+
+nav a:hover{
+    color: yellow;
+}
+.hero{
+    padding: 40px;
+    text-align: center;
+}
+
+.hero img{
+    width: 200px;
+    border-radius: 50%;
+    border: 4px solid white;
+}
+
+.hero h1{
+    font-size: 40px;
+    color: navy;
+}
+
+.hero p{
+    font-size: 20px;
+    color: #333;
+}
+
+.hero button{
+    background-color: green;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 10px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.hero button:hover{
+    background-color: darkgreen;
+}
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    body{
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #dbeafe, #ffffff);
+    color: #333;
+}
+}
+
+header{
+    position: sticky;
+    top: 0;
+    background: white;
+    padding: 20px;
+    z-index: 1000;
+}
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+    font-weight:bold;
+}
+
+.hero{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:50px;
+    padding:60px;
+}
+
+.profile{
+    width:250px;
+    height:250px;
+    object-fit:cover;
+    border-radius:50%;
+    border:5px solid #2563eb;
+}
+
+.hero-text{
+    max-width:500px;
+}
+
+.hero-text h2{
+    font-size:45px;
+    color:#1e3a8a;
+}
+
+.hero-text h3{
+    margin:10px 0;
+    color:#555;
+}
+
+.hero-text p{
+    margin:20px 0;
+    line-height:1.6;
+}
+
+button{
+    background:#2563eb;
+    color:white;
+    padding:12px 25px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    margin-right:10px;
+}
+
+button:hover{
+    background:#1d4ed8;
+}
+.about{
+    background:#ffffff;
+    padding:60px 20px;
+    text-align:center;
+}
+
+.about h2{
+    font-size:36px;
+    color:#2563eb;
+    margin-bottom:20px;
+}
+
+.about p{
+    max-width:700px;
+    margin:auto;
+    font-size:20px;
+    line-height:1.8;
+    color:#555;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 80px;
+    background: white;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+header h1{
+  header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 80px;
+    background: #2563eb;
+    position: sticky;
+    top: 0;
+}
+
+header h1{
+    color: white;
+    font-size: 30px;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    font-weight: bold;
+}
+
+nav a:hover{
+    color: yellow;
+}
+}
+
+nav a{
+    text-decoration: none;
+    color: black;
+    margin-left: 20px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover{
+    color: #2563eb;
+}
+.hero{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+    padding: 80px;
+    flex-wrap: wrap;
+}
+
+.profile{
+    width: 320px;
+    height: 320px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 6px solid #2563eb;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    transition: 0.5s;
+}
+.profile:hover{
+    transform: scale(1.08);
+}
+
+.hero-text{
+    max-width: 550px;
+}
+
+.hero-text h2{
+    font-size: 55px;
+    color: #2563eb;
+    margin-bottom: 10px;
+}
+
+.hero-text h3{
+    font-size: 32px;
+    color: #444;
+    margin-bottom: 20px;
+}
+
+.hero-text p{
+    font-size: 22px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+.buttons{
+    display: flex;
+    gap: 20px;
+}
+
+button{
+    background:#22c55e;
+    color:white;
+    border:none;
+    padding:15px 35px;
+    border-radius:10px;
+    font-size:20px;
+    cursor:pointer;
+    transition:0.3s;
+    margin:10px;
+}
+button:hover{
+    background:#15803d;
+    transform:scale(1.05);
+}
+.contact{
+    background:#2563eb;
+    color:white;
+    text-align:center;
+    padding:60px 20px;
+}
+
+.contact h2{
+    font-size:40px;
+    margin-bottom:20px;
+}
+
+.contact p{
+    font-size:20px;
+    margin:10px 0;
+}
+.skills{
+    padding:70px 20px;
+    background:#f8f9fa;
+}
+
+.skills h2{
+    text-align:center;
+    font-size:40px;
+    color:#2563eb;
+    margin-bottom:40px;
+}
+
+.skill{
+    max-width:700px;
+    margin:20px auto;
+}
+
+.skill h3{
+    margin-bottom:10px;
+}
+
+.bar{
+    background:#ddd;
+    height:25px;
+    border-radius:30px;
+    overflow:hidden;
+}
+
+.fill{
+    height:100%;
+    color:white;
+    text-align:center;
+    line-height:25px;
+    font-weight:bold;
+}
+
+.html{
+    width:90%;
+    background:#e44d26;
+}
+
+.css{
+    width:80%;
+    background:#264de4;
+}
+
+.js{
+    width:20%;
+    background:#f7df1e;
+    color:black;
+}
+/* Responsive Design */
+
+@media (max-width: 768px){
+
+    header{
+        flex-direction: column;
+        text-align: center;
+        padding: 20px;
+    }
+
+    nav{
+        margin-top: 15px;
+    }
+
+    nav a{
+        display: inline-block;
+        margin: 10px;
+    }
+
+    .hero{
+        flex-direction: column;
+        text-align: center;
+        padding: 40px 20px;
+    }
+
+    .profile{
+        width: 220px;
+        height: 220px;
+    }
+
+    .hero-text h2{
+        font-size: 38px;
+    }
+
+    .hero-text h3{
+        font-size: 24px;
+    }
+
+    .hero-text p{
+        font-size: 18px;
+    }
+
+    .buttons{
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+}
+.dark-mode {
+    background-color: #222;
+    color: white;
+}
+
+.dark-mode h1,
+.dark-mode h2,
+.dark-mode h3,
+.dark-mode p,
+.dark-mode a {
+    color: white;
+}
+.hero img{
+    transition:0.5s;
+}
+
+.hero img:hover{
+    transform:scale(1.1);
+}
+button:hover{
+    transform:translateY(-5px);
+    transition:0.3s;
+}
+footer{
+    background:#111;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:50px;
+}
+
+footer p{
+    margin:0;
+}
